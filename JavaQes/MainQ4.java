@@ -70,6 +70,8 @@ class Cone extends Shape {
 // Main class
 public class MainQ4{
 
+
+    
     public static void main(String[] args) {
 
         Sphere s = new Sphere(5);
@@ -81,5 +83,7 @@ public class MainQ4{
 
         c.calc_area();
         c.calc_volume();
+    
+  
     }
 } 
