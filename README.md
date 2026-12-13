@@ -23,4 +23,3 @@ This repository is created for:
 - Backup of source code
 
 
-⭐ Learning Java step by step.
