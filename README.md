@@ -14,12 +14,4 @@ Folders
 - VS Code
 - Git & GitHub
 ```
-Purpose
-```
-This repository is created for:
-- Java practice
-- College practicals
-- Learning GitHub
-- Backup of source code
-
 
